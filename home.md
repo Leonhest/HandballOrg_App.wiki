@@ -9,7 +9,7 @@ MEMBERS:
 - Øyvind Bjørnsrud
 <br>
 
-- [Vision document](uploads/b54f8135c85649016a1efed5c8910ef1/Vision_1-06.pdf)
+- [Vision document](Vision document)
 
 Wiki Structure:
 <br>
