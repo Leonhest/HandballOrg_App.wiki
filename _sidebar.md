@@ -1,5 +1,5 @@
 [Home](Home)
-  - [Vision document](Vision document)
+  - [Vision document](Home/Vision document)
   - [Requirements](Requirements)
     - [Domain model](Domain model)
     - [Sequence diagrams](Sequence Diagrams)
