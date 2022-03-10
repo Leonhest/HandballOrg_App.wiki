@@ -9,9 +9,9 @@ MEMBERS:
 - Øyvind Bjørnsrud
 <br>
 
-- [Vision document](Vision document)
-- [Requirement specification](Requirements)
-- [System documentation](System)
+- [Vision document](Home/Vision document)
+- [Requirement specification](Home/Requirements)
+- [System documentation](Home/System)
 
 Wiki Structure:
 <br>
