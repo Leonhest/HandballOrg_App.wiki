@@ -1,1 +1,1 @@
-- [Vision document](uploads/b54f8135c85649016a1efed5c8910ef1/Vision_1-06.pdf)
+- [Vision](uploads/b54f8135c85649016a1efed5c8910ef1/Vision_1-06.pdf)
