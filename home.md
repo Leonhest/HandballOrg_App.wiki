@@ -10,6 +10,8 @@ MEMBERS:
 <br>
 
 - [Vision document](Vision document)
+- [Requirement specification](Requirements)
+- [System documentation](System)
 
 Wiki Structure:
 <br>
