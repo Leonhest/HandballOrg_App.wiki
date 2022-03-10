@@ -5,7 +5,7 @@ MEMBERS:
 - Eirik Elvestad
 - Leon Hesthaug
 - Trym Hamer Gudvangen
-- Hans Magne Asheim![wiki_struct_pic]
+- Hans Magne Asheim
 - Øyvind Bjørnsrud
 <br>
 
