@@ -1,3 +1,3 @@
-[Domain model](uploads/64ffb2af1f9de03883ccf2d6b17fdd18/HandballApplication__1_.pdf)
+[Domain model](uploads/f66f1b07cce8b60d1f86afad1ebba0fd/Skjermbilde_2022-03-28_kl._13.51.04.png)
+![Skjermbilde_2022-03-28_kl._13.51.04](uploads/f66f1b07cce8b60d1f86afad1ebba0fd/Skjermbilde_2022-03-28_kl._13.51.04.png)
 <br>
-![HandballApplication](uploads/b8a871bcacc71a5f7d4246fda01ed9da/HandballApplication.jpg)
