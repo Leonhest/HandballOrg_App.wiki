@@ -10,6 +10,7 @@
     - [Universal design](Home/Requirements/Universal Design)
       - [WCAG 2.1](Home/Requirements/Universal Design/WCAG 2.1)
       - [Donald Norman's principles](Home/Requirements/Universal Design/Donald Norman's principles)
+      - [Jeff Johnson's design principles](Home/Requirements/Universal Design/Jeff Johnson's design principles)
   - [System](Home/System)
     - [Source code](Home/System/Source Code)
     - [Testing](Home/System/Testing)
