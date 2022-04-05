@@ -1,0 +1,1 @@
+This page contains information on which points covered of Donald Norman's principles
