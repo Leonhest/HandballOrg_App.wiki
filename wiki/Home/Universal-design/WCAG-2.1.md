@@ -1,1 +1,0 @@
-This page informs about the points of WCAG 2.1 which is covered in the application 
