@@ -1,1 +1,0 @@
-This page contains which points under WCAG our application covers
