@@ -17,4 +17,5 @@ Not relevant for our application as it does not provide audio or video
 1.4.1 Color is used to convey information in addition to text.
 Example: On Submit buttons we have colored them green to indicate that the button confirms an action
 1.4.2 No audio control is provided in our application. Therefore, this point in irrelevant
-1.4.3 There is implemented a contrast between visual presentation of a contrast over 4.5:1. The applications contrast between text and images of text has a contrast of # SPECIFIY
+1.4.3 There is implemented a contrast between visual presentation of a contrast over 4.5:1. The applications contrast between text and images of text has a contrast of 
+# SPECIFIY
