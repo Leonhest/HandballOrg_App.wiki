@@ -69,8 +69,8 @@ The constraints of the program intentionally reduces the user's choices and pote
 Lastly, Norman encourages a design which focuses on maintaining consistency. This principle discusses the idea of providing an interface where the user isn't unintentionally surprised and where similar actions provide similar feedback/reactions. In the program, all buttons with the same function has the same name, and are located in the same place. Another example is that the tableview contains the same structure of data for every element in a given table. The rows in a Tournament table include the name, start date, and end date in that order. Consequently, every tournament added will have its information listed in that order within the table.
 
 ![buttonbarExample](uploads/4e6cad88fe50bc56199ea0bc6a42d49b/buttonbarExample.png)
-                  Figure 9. Button Bar Example)_
+                  Figure 9. Button Bar Example
 
 ![higlylightExample](uploads/f26f3647f64ac1dd47215256ebadc74b/higlylightExample.png)
 
-> Figure 10. Tournament Page Example
+                  Figure 10. Tournament Page Example
