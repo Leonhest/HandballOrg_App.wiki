@@ -1,4 +1,4 @@
-Within the field of human-computer interaction, the accomplished researcher Donald Norman is acclaimed for his principles surrounding universal design. The central idea's of Norman's principles is the desire for an intuitive design which overcomes what he claims are the two major pitfalls of interfaces: "the gulf of execution" and "the gulf of evaluation".
+Within the field of human-computer interaction, the accomplished researcher Donald Norman is acclaimed for his principles surrounding universal design. The central points of Norman's principles is the desire for an intuitive design which overcomes what he claims are the two major pitfalls of interfaces: "the gulf of execution" and "the gulf of evaluation".
 
 Gulf of execution - the gap between a user's goal for action and the means to execute that goal such as going through obstacles to close a page or submit a contact form.
 
@@ -14,7 +14,7 @@ The program is created in a way such that the user can easily identify focused e
 
 ![higlylightExample](uploads/05970b1f81ed683aeb29717134a1e435/higlylightExample.png)
 
-                               Figure 1. Tournament Page Example
+                              <t> Figure 1. Tournament Page Example
 
 ![resultsExsample](uploads/ec7dd025bb340a43cce66db01973af51/resultsExsample.png)
 
