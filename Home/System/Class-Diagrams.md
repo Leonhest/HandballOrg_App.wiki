@@ -1,6 +1,6 @@
 The image underneath shows a class diagram for both the backend and controller packages
 
-HandballApp Class diagram](uploads/c4088e383aef01c2f4da169bfce8ee80/HandballAppDomainModel_fianlprod1.png)
+[HandballApp Class diagram](uploads/c4088e383aef01c2f4da169bfce8ee80/HandballAppDomainModel_fianlprod1.png)
 <br>
 
 ![HandballAppDomainModel_fianlprod1](uploads/c4088e383aef01c2f4da169bfce8ee80/HandballAppDomainModel_fianlprod1.png)
