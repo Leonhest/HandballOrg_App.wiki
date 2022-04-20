@@ -14,7 +14,7 @@ The program is created in a way such that the user can easily identify focused e
 
 ![higlylightExample](uploads/05970b1f81ed683aeb29717134a1e435/higlylightExample.png)
 
-                  Figure 1. Tournament Page Example
+                  Figure 1. Tournament_Page_Example
 
 ![resultsExsample](uploads/ec7dd025bb340a43cce66db01973af51/resultsExsample.png)
 
