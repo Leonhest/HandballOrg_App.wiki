@@ -24,6 +24,7 @@ _(Tournament Page Example)_
 _(Team Registery Example)_
 
 
+
 **2.Feedback**
 The current build of the application includes code that informs the user about changes they have done in the program. If the user registers a new team, it shows up immediately. Also, invalid input will be caught and the user will be notified with a text specifying the error. Overall, the program provides immediate feedback to the user.
 
@@ -36,11 +37,15 @@ _(Team Registery Example)_
 _(Invalid Input Example)_
 
 
+
 **3.Affordance**
 The layout of our program is intuitive and easily understandable such that the user can navigate and perform desired functions just by exploring (looking and listening). The program's main page has a menu/button bar with all functions represented by tabs, allowing the user to readily access and change pages. There are no extra obstacles for the user to overcome when trying to accomplish a task and the interface is self-explanatory.
 
 ![mainPageExample](uploads/e88351ca0756a2691b867db31d4ca43f/mainPageExample.png)
+
 _(Main Page Example)_
+
+
 
 **4.Mapping**
 Throughout the program, there is a constant focus on mapping. An example of this is the region choice page which has six buttons with six pictures representing their effects. (What pictures and what effects)The other pages also maintain the focus on the connection between visual understanding and function. If you look at the program's tableview, you can easily understand it is scrollable due to the connection people have with the scrollbar. The scrollbar also has the additional benefit of providing immediate feedback when used.
@@ -53,17 +58,20 @@ _(Region Choice Example)_
 
 _(FeedBack Example)_
 
+
+
 **5.Constraints**
 The constraints of the program intentionally reduces the user's choices and potential errors. This is done in order to help guide the user through the program and avoid that potential gulf of execution. A good example is that the text field inputs are restricted in a way such that the user cannot insert information that doesn't give sense. A phone number text input cannot include letters, only numbers.
 
 ![phonenumberExsample](uploads/3718b6725abda9ce6642122cd87e74f8/phonenumberExsample.png)
 _(Phone Number Example)_
 
+
+
 **6.Consistency**
 Lastly, Norman encourages a design which focuses on maintaining consistency. This principle discusses the idea of providing an interface where the user isn't unintentionally suprised and where similar actions provide similar feedback/reactions. In the program, all buttons with the same function has the same name, and are located in the same place. Another example is that the tableview contains the same structure of data for every element in a given table. The rows in a Tournament table include the name, start date, and end date in that order. Consequently, every tournament added will have its information listed in that order within the table.
 
 ![buttonbarExample](uploads/4e6cad88fe50bc56199ea0bc6a42d49b/buttonbarExample.png)
-
 _(Button Bar Example)_
 
 ![higlylightExample](uploads/f26f3647f64ac1dd47215256ebadc74b/higlylightExample.png)
