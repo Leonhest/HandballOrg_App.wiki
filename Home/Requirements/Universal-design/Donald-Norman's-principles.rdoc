@@ -2,7 +2,7 @@ Within the field of human-computer interaction, the accomplished researcher Dona
 
 Gulf of execution - the gap between a user's goal for action and the means to execute that goal such as going through obstacles to close a page or submit a contact form.
 
-Gulf of evaluation - when a user is expecting feedback from a system, and the system either doesn’t provide the feedback at all or, alternatively, doesn't give the feedback the user is expecting.
+Gulf of evaluation - the gap between a user’s expectation of an action (i.e. receiving some form of feedback) and the lack of expected or any response.
 
 CHANGE THIS^^^ Directly copied
 
