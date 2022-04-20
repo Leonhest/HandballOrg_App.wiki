@@ -4,9 +4,6 @@ Gulf of execution - the gap between a user's goal for action and the means to ex
 
 Gulf of evaluation - the gap between a user’s expectation of an action (i.e. receiving some form of feedback) and the lack of expected or any response.
 
-CHANGE THIS^^^ Directly copied
-
-
  Siter: https://www.enginess.io/insights/6-principles-design-la-donald-norman#:~:text=Norman's%20main%20idea%20is%20that,and%20the%20gulf%20of%20evaluation. 
 
 He has provided six key design principles to keep in mind when designing an interactive design. 
