@@ -7,6 +7,6 @@ The image underneath shows a class diagram for both the backend and controller p
 
 Remark! There is made some simplifications in the relationship for the connection between the classes in the backend and controller packages. The reason for this simplification is to present a more clear and readable class diagram. An example for the connections between the backend class Tournament and the controllers is attached below 
 
-HandballApp Connections To Tournament](uploads/ca3d59e456af5118ac09782f9ddb1de5/HandballAppConnectionTournament_fianlprod.png)
+[HandballApp Connections To Tournament](uploads/ca3d59e456af5118ac09782f9ddb1de5/HandballAppConnectionTournament_fianlprod.png)
 
 ![HandballAppConnectionTournament_fianlprod](uploads/ca3d59e456af5118ac09782f9ddb1de5/HandballAppConnectionTournament_fianlprod.png)
