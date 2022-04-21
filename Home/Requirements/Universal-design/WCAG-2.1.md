@@ -26,7 +26,7 @@ Not relevant for our application as it does not provide audio or video
 
 ## 1.4 Use of color
 1.4.1 Color is used to convey information in addition to text.
-Example: On Submit buttons we have colored them green to indicate that the button confirms an action
+Example: On Submit buttons the usage of green color indicate that the button confirms an action
 <br>
 1.4.2 No audio control is provided in our application. Therefore, this point in irrelevant
 <br>
@@ -41,4 +41,12 @@ Example: On Submit buttons we have colored them green to indicate that the butto
 1.4.7 The application does not contain any background sounds.
 <br>
 1.4.9 The application consist of limited use of pictures of text; however, when such images are used, they are solely decorational. 
-
+<br>
+1.4.10 The application uses scroling functionalites to prevent loss of information. This functionalities can be epecialy found when using list and tabel for crucial information
+<br>
+1.4.11 Usage of colors, or images with small contrast is avoided in cosideration low vison disabilites. 
+<br>
+1.4.12 The application uses larger spacing between text fields to avoid confucion. Example: Spacing between text fields when during team registration.
+<br>
+1.4.13 Implementation of focus point used in list and tableview. This funcionality is multitrethed especialy in auto selection. Example: Selection of focused/selected match autofills information.
+<br>
