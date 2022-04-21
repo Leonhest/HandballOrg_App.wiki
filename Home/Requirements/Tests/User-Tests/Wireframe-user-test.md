@@ -1,9 +1,13 @@
 Attached is the Wireframe user test and the summary document
 
-Wireframe user test:
+Wireframe user test plan:
 <br>
-[Wireframe_user_test.pdf](uploads/a19418ddb9d7fe1d06aa8202e3bc8d8c/Wireframe_user_test.pdf)
+[User_Test_plan_wireframe.pdf](uploads/31d92bdb6a49728c105388b912168474/User_Test_plan_wireframe.pdf)
+
+Wireframe user test transcript:
+<br>
+[Wireframe_user_test_transcript.pdf](uploads/ad6ddc46a81b662e931da883e7660b1e/Wireframe_user_test_transcript.pdf)
 
 Wireframe user test summary:
 <br>
-[Summary_of_wireframe_user_tests.pdf](uploads/3ce3d78c687be78053859b9d6cfca088/Summary_of_wireframe_user_tests.pdf)
+[Summary_wireframe_user_test.pdf](uploads/804b8d736d6c2fe85641e57e9c5445fb/Summary_wireframe_user_test.pdf)
