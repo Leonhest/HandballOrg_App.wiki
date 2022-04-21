@@ -93,6 +93,12 @@ Since there are no instances when inactivity causes the loss or corruption of da
 2.4.6 headings and labels describe the subject or purpose of the text
 <br>
 2.4.7 The application has visible indication of selected input field
+<br>
+2.4.8 Application shows pagelocation by headers
+<br>
+2.4.9 Consistency is used to avoid linking missunderstanding 
+<br>
+2.4.10 The application uses headers for content purposes
 
 
 
