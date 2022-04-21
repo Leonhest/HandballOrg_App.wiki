@@ -78,8 +78,10 @@ Currently, the accessibility of the application is not dependent on authorizatio
 2.2.6
 Since there are no instances when inactivity causes the loss or corruption of data, the user does not receive any warning. Again, the data is automatically saved when the user logs out, but the user is never forcefully logged out.
 <br>
+## 2.3 Seizures and Physical Reactions
 2.3.1 No elements blink more than 3 times per second.
 <br>
+## 2.4 Navigable
 2.4.2 All pages have a descriptive title that describe the topic or purpose.
 <br>
 2.4.3 The order in which the user navigates through the application does not affect the function of the application.
