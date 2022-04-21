@@ -51,8 +51,10 @@ Example: On Submit buttons the usage of green color indicate that the button con
 1.4.13 Implementation of focus point used in list and tableview. This funcionality is multitrethed especialy in auto selection. Example: Selection of focused/selected match autofills information.
 
 
-
+## 2.1 Keyboard Accessible
 EIRIK PUT HERE
+
+## 2.2 Enough Time
 <br>
 2.2.1 
 The only time limits existing in the program are the loading of tournaments and the 20 Hour Exception based on the end date. The first limit abides by the essential exception, where altering the time when the deadline approaches would remove its inherent value. Furthermore, due to the natural length of a tournament, the user will always have the option of changing the limit. ***EXAMPLE***
