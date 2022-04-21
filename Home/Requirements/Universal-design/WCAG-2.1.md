@@ -31,7 +31,6 @@ Example: On Submit buttons we have colored them green to indicate that the butto
 1.4.2 No audio control is provided in our application. Therefore, this point in irrelevant
 <br>
 1.4.3 There is implemented a contrast between visual presentation of a contrast over 4.5:1. The applications contrast between text and images of text has a contrast of 
-# SPECIFIY
 <br>
 1.4.4 A 200% zoom can be accomplished without losing information.
 <br> dfdffvksødfgjsadkglsjkzfdgsjkld
