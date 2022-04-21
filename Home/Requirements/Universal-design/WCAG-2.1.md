@@ -33,5 +33,12 @@ Example: On Submit buttons we have colored them green to indicate that the butto
 1.4.3 There is implemented a contrast between visual presentation of a contrast over 4.5:1. The applications contrast between text and images of text has a contrast of 
 <br>
 1.4.4 A 200% zoom can be accomplished without losing information.
-<br> dfdffvksødfgjsadkglsjkzfdgsjkld
-1.4.5 The text will not consist of pictures, but text instead
+<br> 
+1.4.5 The visual presention does not consist of pictures, but written text instead.
+<br>
+1.4.6 The application has high contrast between text and pictures 
+<br>
+1.4.7 The application does not contain any background sounds.
+<br>
+1.4.9 The application consist of limited use of pictures of text; however, when such images are used, they are solely decorational. 
+
