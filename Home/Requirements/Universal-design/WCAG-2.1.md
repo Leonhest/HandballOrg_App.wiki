@@ -50,3 +50,32 @@ Example: On Submit buttons the usage of green color indicate that the button con
 <br>
 1.4.13 Implementation of focus point used in list and tableview. This funcionality is multitrethed especialy in auto selection. Example: Selection of focused/selected match autofills information.
 <br>
+
+
+EIRIK PUT HERE
+
+
+
+2.2.1 
+The only time limits existing in the program are the loading of tournaments and the 20 Hour Exception based on the end date. The first limit abides by the essential exception, where altering the time when the deadline approaches would remove its inherent value. Furthermore, due to the natural length of a tournament, the user will always have the option of changing the limit. ***EXAMPLE***
+
+<br>
+
+2.2.2
+The program does not automatically update the user or information nor are there any blinking animations/changes. The user has full control over the movements within the application, which includes scrolling.
+
+<br>
+2.2.3
+There are no actions within the application that are reaction-dependent. Therefore, the user does not have to be concerned with timing of interaction. 
+
+<br>
+2.2.4
+The application only provides interruptions when warning the user about invalid input or invalid actions. However, even with these warnings (pop-up), once the user has acknowledged the error, they may proceed with using the application as before.
+
+<br>
+2.2.5
+Currently, the accessibility of the application is not dependent on authorization and authentication. Therefore, session expiration is not a concern; however, once a user logs out, the data entered within the session is automatically saved.
+
+<br>
+2.2.6
+Since there are no instances when inactivity causes the loss or corruption of data, the user does not receive any warning. Again, the data is automatically saved when the user logs out, but the user is never forcefully logged out.
