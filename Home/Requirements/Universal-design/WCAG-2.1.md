@@ -60,7 +60,6 @@ EIRIK PUT HERE
 The only time limits existing in the program are the loading of tournaments and the 20 Hour Exception based on the end date. The first limit abides by the essential exception, where altering the time when the deadline approaches would remove its inherent value. Furthermore, due to the natural length of a tournament, the user will always have the option of changing the limit. ***EXAMPLE***
 
 <br>
-
 2.2.2
 The program does not automatically update the user or information nor are there any blinking animations/changes. The user has full control over the movements within the application, which includes scrolling.
 
