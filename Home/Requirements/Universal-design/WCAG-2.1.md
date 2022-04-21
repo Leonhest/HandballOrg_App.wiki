@@ -34,4 +34,5 @@ Example: On Submit buttons we have colored them green to indicate that the butto
 # SPECIFIY
 <br>
 1.4.4 A 200% zoom can be accomplished without losing information.
+<br> dfdffvksødfgjsadkglsjkzfdgsjkld
 1.4.5 The text will not consist of pictures, but text instead
