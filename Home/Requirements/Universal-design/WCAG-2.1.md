@@ -77,3 +77,28 @@ Currently, the accessibility of the application is not dependent on authorizatio
 <br>
 2.2.6
 Since there are no instances when inactivity causes the loss or corruption of data, the user does not receive any warning. Again, the data is automatically saved when the user logs out, but the user is never forcefully logged out.
+<br>
+2.3.1 No elements blink more than 3 times per second.
+<br>
+2.4.2 All pages have a descriptive title that describe the topic or purpose.
+<br>
+2.4.3 The order in which the user navigates through the application does not affect the function of the application.
+<br>
+2.4.4 all links such as buttons and dropdown have an appropriate and descriptive title.
+<br>
+2.4.5 The application guides the user through a path to achieve a result.
+<br>
+2.4.6 headings and labels describe the subject or purpose of the text
+<br>
+2.4.7 The application has visible indication of selected input field
+
+
+
+
+
+
+
+
+
+
+
