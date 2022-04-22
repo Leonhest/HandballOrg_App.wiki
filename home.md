@@ -7,6 +7,7 @@ MEMBERS:
 - Trym Hamer Gudvangen
 - Hans Magne Asheim
 - Øyvind Bjørnsrud
+- Tomas Beranek
 <br>
 
 - [Vision document](Home/Vision document)
