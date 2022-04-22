@@ -52,7 +52,7 @@ Example: On Submit buttons the usage of green color indicate that the button con
 
 ## 2 Possible to operate
 <br>
-It is possible to operate user interface components and navigation features
+It is possible to operate user interface components and navigation features.
 
 ## 2.1 Keyboard Accessible
 <br>
@@ -61,7 +61,7 @@ All functionality in the application is possible to operate from the keyboard. U
 
 <br>
 2.1.2 No keyboard trap
-The user can navigate through the application with the keyboard interface. If it is needed to press another button than tab or arroykeys, the user will be notified what press next
+The user can navigate through the application with the keyboard interface. If it is needed to press another button than tab or arroykeys, the user will be notified what press next.
 
 <br>
 2.1.3 Keyboard
@@ -69,7 +69,7 @@ There are no functions in the program that is depending on when a button is pres
 
 <br>
 2.1.4 Character Key Shortcuts
-There are no key shortcuts in out program
+There are no key shortcuts in out program.
 
 
 ## 2.2 Enough Time
