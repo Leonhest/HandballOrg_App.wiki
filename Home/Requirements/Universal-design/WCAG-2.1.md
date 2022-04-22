@@ -101,7 +101,6 @@ Since there are no instances when inactivity causes the loss or corruption of da
 
 ## 2.4 Navigable
 2.4.2 All pages have a descriptive title that describe the topic or purpose.
-
 <br>
 2.4.3 The order in which the user navigates through the application does not affect the function of the application.
 
