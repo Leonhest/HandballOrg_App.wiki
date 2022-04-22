@@ -117,7 +117,34 @@ Since there are no instances when inactivity causes the loss or corruption of da
 2.4.9 Consistency is used to avoid linking missunderstanding 
 <br>
 2.4.10 The application uses headers for content purposes
-
+<br>
+##3.1 Understandable 
+<br>
+3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content
+<br>
+##3.2 Predictable
+<br>
+3.2.1 The application does not change context when focused
+<br>
+3.2.2 Context changes does not occure on input, but data is registered.
+<br>
+3.2.3 Consistency in navigation is applied
+<br>
+3.2.4 Consistency in functionalities is applied
+<br>
+## 3.3 Input Assistance
+<br>
+3.3.1 The application takes usage of user feedback when error occures
+<br>
+3.3.2 Information throught text or labels is included
+<br>
+3.3.3 Error feedback provides informative text messages
+<br>
+##4.1 Compatible
+<br>
+4.1.1 View should be without error, and duplication is only used where specifications allow this.
+<br>
+4.1.3 Application is documented, and user is informed about changes in program. Example: When team is added a confirmation box is presented
 
 
 
