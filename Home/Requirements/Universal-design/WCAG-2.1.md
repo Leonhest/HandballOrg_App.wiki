@@ -56,17 +56,16 @@ It is possible to operate user interface components and navigation features
 
 ## 2.1 Keyboard Accessible
 <br>
-All functionality in the application is possible to operate from the keyboard
-
 2.1.1 Keyboard
-<br>
-It is possible to operate the application from the keyboard. This is important because blind people goes through websites and applications through function to function 
+All functionality in the application is possible to operate from the keyboard. User can operate the program through tab and arrowkeys.
 
+<br>
 2.1.2 No keyboard trap
-<br>
-The user can navigate through the application with the keyboard interface, 
+The user can navigate through the application with the keyboard interface. If it is needed to press another button than tab or arroykeys, the user will be notified what press next
 
+<br>
 2.1.3 Keyboard
+There are no functions in the program that is depending on when a button is pressed.
 
 
 ## 2.2 Enough Time
