@@ -122,7 +122,7 @@ Since there are no instances when inactivity causes the loss or corruption of da
 <br>
 3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content
 <br>
-##3.2 Predictable
+## 3.2 Predictable
 <br>
 3.2.1 The application does not change context when focused
 <br>
@@ -140,7 +140,7 @@ Since there are no instances when inactivity causes the loss or corruption of da
 <br>
 3.3.3 Error feedback provides informative text messages
 <br>
-##4.1 Compatible
+## 4.1 Compatible
 <br>
 4.1.1 View should be without error, and duplication is only used where specifications allow this.
 <br>
