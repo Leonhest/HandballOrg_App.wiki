@@ -1,5 +1,7 @@
 This page informs about the points of WCAG 2.1 which is covered in the application 
 
+# 1 Perceivable 
+
 ## 1.1 Text alternatives
 1.1.1 There are text alternatives for all non-text elements. The reason for this is to communicate the purpose of the element in different and equivalent ways. 
 
@@ -42,26 +44,26 @@ Example: On Submit buttons the usage of green color indicate that the button con
 <br>
 1.4.9 The application consist of limited use of pictures of text; however, when such images are used, they are solely decorational. 
 <br>
-1.4.10 The application uses scroling functionalites to prevent loss of information. This functionalities can be epecialy found when using list and tabel for crucial information
+1.4.10 The application uses scrolling functionality to prevent loss of information. This functionalities can be especially found when using list and table for crucial information
 <br>
-1.4.11 Usage of colors, or images with small contrast is avoided in cosideration low vison disabilites. 
+1.4.11 Usage of colors, or images with small contrast is avoided in consideration of low vision disability. 
 <br>
-1.4.12 The application uses larger spacing between text fields to avoid confucion. Example: Spacing between text fields when during team registration.
+1.4.12 The application uses larger spacing between text fields to avoid confusion. Example: Spacing between text fields when during team registration.
 <br>
-1.4.13 Implementation of focus point used in list and tableview. This funcionality is multitrethed especialy in auto selection. Example: Selection of focused/selected match autofills information.
+1.4.13 Implementation of focus point used in list and tableview. This functionality is multithreaded especially in auto selection. Example: Selection of focused/selected match autofills information.
 
-## 2 Possible to operate
+# 2 Possible to operate
 <br>
 It is possible to operate user interface components and navigation features.
 
 ## 2.1 Keyboard Accessible
 <br>
 2.1.1 Keyboard
-All functionality in the application is possible to operate from the keyboard. User can operate the program through tab and arrowkeys.
+All functionality in the application is possible to operate from the keyboard. User can operate the program through tab and arrow keys.
 
 <br>
 2.1.2 No keyboard trap
-The user can navigate through the application with the keyboard interface. If it is needed to press another button than tab or arroykeys, the user will be notified what press next.
+The user can navigate through the application with the keyboard interface. If it is needed to press another button than tab or arrow keys, the user will be notified what press next.
 
 <br>
 2.1.3 Keyboard
@@ -101,7 +103,7 @@ Since there are no instances when inactivity causes the loss or corruption of da
 2.3.1 No elements blink more than 3 times per second.
 <br>
 
-## 2.4 Navigatable
+## 2.4 Navigateable
 2.4.2 All pages have a descriptive title that describe the topic or purpose.
 <br>
 2.4.3 The order in which the user navigates through the application does not affect the function of the application.
@@ -117,19 +119,21 @@ title.
 <br>
 2.4.8 Application shows pagelocation by headers.
 <br>
-2.4.9 Consistency is used to avoid linking missunderstanding.
+2.4.9 Consistency is used to avoid linking misunderstanding.
 <br>
 2.4.10 The application uses headers for content purposes.
 <br>
 
+# 3 Understandable
+
 ## 3.1 Understandable 
-3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content.
+3.1.1 Accessible text and accessible help is used frequently to ensure understanding of content.
 <br>
 
 ## 3.2 Predictable
 3.2.1 The application does not change context when focused.
 <br>
-3.2.2 Context changes does not occure on input, but data is registered..
+3.2.2 Context changes does not occur on input, but data is registered..
 <br>
 3.2.3 Consistency in navigation is applied.
 <br>
@@ -137,24 +141,16 @@ title.
 <br>
 
 ## 3.3 Input Assistance
-3.3.1 The application takes usage of user feedback when error occures.
+3.3.1 The application takes usage of user feedback when error occurs.
 <br>
-3.3.2 Information throught text or labels is included.
+3.3.2 Information through text or labels is included.
 <br>
 3.3.3 Error feedback provides informative text messages.
 <br>
+
+# 4 Robust
 
 ## 4.1 Compatible
 4.1.1 View should be without error, and duplication is only used where specifications allow this.
 <br>
 4.1.3 Application is documented, and user is informed about changes in program. Example: When team is added a confirmation box is presented
-
-
-
-
-
-
-
-
-
-
