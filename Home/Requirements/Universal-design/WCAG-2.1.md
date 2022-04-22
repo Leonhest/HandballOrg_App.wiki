@@ -67,6 +67,10 @@ The user can navigate through the application with the keyboard interface. If it
 2.1.3 Keyboard
 There are no functions in the program that is depending on when a button is pressed.
 
+<br>
+2.1.4 Character Key Shortcuts
+There are no key shortcuts in out program
+
 
 ## 2.2 Enough Time
 2.2.1 
