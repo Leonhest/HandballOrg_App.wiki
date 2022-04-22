@@ -101,48 +101,69 @@ Since there are no instances when inactivity causes the loss or corruption of da
 
 ## 2.4 Navigable
 2.4.2 All pages have a descriptive title that describe the topic or purpose.
+
 <br>
 2.4.3 The order in which the user navigates through the application does not affect the function of the application.
+
 <br>
-2.4.4 all links such as buttons and dropdown have an appropriate and descriptive title.
+2.4.4 all links such as buttons and dropdown have an appropriate and descriptive 
+title.
+
 <br>
 2.4.5 The application guides the user through a path to achieve a result.
+
 <br>
-2.4.6 headings and labels describe the subject or purpose of the text
+2.4.6 headings and labels describe the subject or purpose of the text.
+
 <br>
-2.4.7 The application has visible indication of selected input field
+2.4.7 The application has visible indication of selected input field.
+
 <br>
-2.4.8 Application shows pagelocation by headers
+2.4.8 Application shows pagelocation by headers.
+
 <br>
-2.4.9 Consistency is used to avoid linking missunderstanding 
+2.4.9 Consistency is used to avoid linking missunderstanding.
+
 <br>
-2.4.10 The application uses headers for content purposes
+2.4.10 The application uses headers for content purposes.
+
 <br>
 ## 3.1 Understandable 
 <br>
-3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content
+3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content.
+
 <br>
 ## 3.2 Predictable
+
 <br>
-3.2.1 The application does not change context when focused
+3.2.1 The application does not change context when focused.
+
 <br>
-3.2.2 Context changes does not occure on input, but data is registered.
+3.2.2 Context changes does not occure on input, but data is registered..
+
 <br>
-3.2.3 Consistency in navigation is applied
+3.2.3 Consistency in navigation is applied.
+
 <br>
-3.2.4 Consistency in functionalities is applied
+3.2.4 Consistency in functionalities is applied.
+
 <br>
 ## 3.3 Input Assistance
+
 <br>
-3.3.1 The application takes usage of user feedback when error occures
+3.3.1 The application takes usage of user feedback when error occures.
+
 <br>
-3.3.2 Information throught text or labels is included
+3.3.2 Information throught text or labels is included.
+
 <br>
-3.3.3 Error feedback provides informative text messages
+3.3.3 Error feedback provides informative text messages.
+
 <br>
 ## 4.1 Compatible
 <br>
 4.1.1 View should be without error, and duplication is only used where specifications allow this.
+
 <br>
 4.1.3 Application is documented, and user is informed about changes in program. Example: When team is added a confirmation box is presented
 
