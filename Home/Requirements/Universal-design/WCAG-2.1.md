@@ -50,9 +50,24 @@ Example: On Submit buttons the usage of green color indicate that the button con
 <br>
 1.4.13 Implementation of focus point used in list and tableview. This funcionality is multitrethed especialy in auto selection. Example: Selection of focused/selected match autofills information.
 
+## 2 Possible to operate
+<br>
+It is possible to operate user interface components and navigation features
 
 ## 2.1 Keyboard Accessible
-EIRIK PUT HERE
+<br>
+All functionality in the application is possible to operate from the keyboard
+
+## 2.1.1 Keyboard
+<br>
+It is possible to operate the application from the keyboard. This is important because blind people goes through websites and applications through function to function 
+
+## 2.1.2 No keyboard trap
+<br>
+The user can navigate through the application with the keyboard interface, 
+
+## 2.1.3 Keyboard
+
 
 ## 2.2 Enough Time
 2.2.1 
