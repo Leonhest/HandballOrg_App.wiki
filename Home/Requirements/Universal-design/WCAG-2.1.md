@@ -58,15 +58,15 @@ It is possible to operate user interface components and navigation features
 <br>
 All functionality in the application is possible to operate from the keyboard
 
-## 2.1.1 Keyboard
+2.1.1 Keyboard
 <br>
 It is possible to operate the application from the keyboard. This is important because blind people goes through websites and applications through function to function 
 
-## 2.1.2 No keyboard trap
+2.1.2 No keyboard trap
 <br>
 The user can navigate through the application with the keyboard interface, 
 
-## 2.1.3 Keyboard
+2.1.3 Keyboard
 
 
 ## 2.2 Enough Time
