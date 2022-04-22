@@ -118,7 +118,7 @@ Since there are no instances when inactivity causes the loss or corruption of da
 <br>
 2.4.10 The application uses headers for content purposes
 <br>
-##3.1 Understandable 
+## 3.1 Understandable 
 <br>
 3.1.1 Accessable text and accessable help is used frequently to ensure understanding of content
 <br>
