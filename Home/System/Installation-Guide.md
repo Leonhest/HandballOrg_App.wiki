@@ -33,13 +33,13 @@ The project can now run from the chosen folder
 ### Download project as zip
 1. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002)
 
-2. Make sure you are on the front page: arrow 1 on the illustration beneath 
+2. Make sure you are on the front page
 
-3. Press "Download": arrow 2 on the illustration beneath
+3. Press "Download"
 
-4. Press "Download artifacts"
+4. Press "zip"
 
-![Zip_Project](uploads/5e88106739e14159603e568f87391b4b/Zip_Project.jpg)
+![ZipDownload](uploads/452f572467b663e63cdaf46cb826c14a/ZipDownload.jpg)
 
 ## Step 3 - Open the project in an IDE
 The project runs through an IDE. This example is opened in IntelliJ 
@@ -58,10 +58,10 @@ To run the application, a configuration is needed
 2. Click on "Add new...": arrow 2 on the illustration beneath
 ![Add_new](uploads/225170ad8a71e36edf92f7073b32fc84/Add_new.jpg)
 
-3. Run Configuration window
-- In the run command field, type "clean javafx:run: arrow 3 on the illustration beneath
-- Click "Apply": arrow 4 on the illustration beneath
-- Click "Ok": arrow 5 on the illustration beneath
+3. Run Configuration window<br>
+   3. In the run command field, type "clean javafx:run"<br>
+   4. Click "Apply"<br>
+   5. Click "Ok"<br>
 ![Command](uploads/5cfe9a7f0537095d4c78f038df306ffc/Command.jpg)
 
 The window will change to the first page presented when intelliJ opens a project. At the "Add configuration" this should be shown:
