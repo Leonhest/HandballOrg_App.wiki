@@ -25,7 +25,11 @@ Link to SDK17 download:
 
 3. Open terminal locate the folder that will hold the project
 
-4. Copy this text: git clone https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06.git
+4. Copy this text: 
+```bash
+git clone https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06.git
+```
+
 <br>and paste it inside the terminal and press enter
 
 The project can now run from the chosen folder
@@ -59,7 +63,10 @@ To run the application, a configuration is needed
 ![Add_new](uploads/225170ad8a71e36edf92f7073b32fc84/Add_new.jpg)
 
 3. Run Configuration window<br>
-   3. In the run command field, type "clean javafx:run"<br>
+   3. In the run command field, type: 
+      ```bash
+      clean javafx:run
+      ```
    4. Click "Apply"<br>
    5. Click "Ok"<br>
 ![Command](uploads/5cfe9a7f0537095d4c78f038df306ffc/Command.jpg)
