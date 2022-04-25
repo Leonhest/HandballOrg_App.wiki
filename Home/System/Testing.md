@@ -19,7 +19,7 @@ legg inn tekst her
 
 ### Team test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.33.34](uploads/ca84f79367df5bf969295b68f48e4baf/Skjermbilde_2022-04-24_kl._15.33.34.png)
+![Screenshot_2022-04-25_at_15.06.43](uploads/7f753b562b0667a93b7a77a9062659b1/Screenshot_2022-04-25_at_15.06.43.png)
 
 ### TournamentRegister test
 legg inn tekst her
