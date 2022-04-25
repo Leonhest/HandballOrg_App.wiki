@@ -11,7 +11,7 @@ legg inn tekst her
 
 ### Results test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.32.14](uploads/d7e8e115675351cfe1a756f9f4649f8b/Skjermbilde_2022-04-24_kl._15.32.14.png)
+![Screenshot_2022-04-25_at_14.55.16](uploads/43eb57ed0c0f6e93055f162623bea860/Screenshot_2022-04-25_at_14.55.16.png)
 
 ### Teamregister test
 legg inn tekst her
