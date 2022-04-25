@@ -1,1 +1,1 @@
-temp
+Hvordan vi har lagret informasjon
