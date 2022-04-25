@@ -27,7 +27,7 @@ Tests exception handling in TournamentRegister class.
 
 ### Tournament test 
 Tests functionality in Tournament class including adding a match.
-![Screenshot_2022-04-25_at_15.09.18](uploads/084f230045853614bf94f9f4218fa98a/Screenshot_2022-04-25_at_15.09.18.png)
+![Screenshot_2022-04-25_at_15.32.45](uploads/2afb27f04988fcd48283168a315c2ea5/Screenshot_2022-04-25_at_15.32.45.png)
 
 ### User test
 Tests constructor and email registration.
