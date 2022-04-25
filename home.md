@@ -17,4 +17,4 @@
 
 ### Wiki Structure
 <br>
-![wiki_struct_pic](uploads/3240ad29273df18831967299645a7f04/wiki_struct_pic.png)
+![wiki_struct_pic](uploads/b44a76abcf43f8557d5980bc0dece3e6/wiki_struct_pic.png)
