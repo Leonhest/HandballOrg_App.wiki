@@ -3,7 +3,7 @@ Testclasses for the application is located [**here**](https://gitlab.stud.idi.nt
 # Backend
 ### Administrator test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.31.21](uploads/cbe2d25458c8a9c954a4c11ff7dbff88/Skjermbilde_2022-04-24_kl._15.31.21.png)
+![Screenshot_2022-04-25_at_14.47.07](uploads/e69f2073e413c9d0c7fd5ad6649bc419/Screenshot_2022-04-25_at_14.47.07.png)
 
 ### Match test
 legg inn tekst her
