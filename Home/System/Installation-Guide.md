@@ -21,7 +21,7 @@ Link to SDK17 download:
 ### Download project through clone from git:
 1. Download Git if you do not have Git: [Download Git](https://git-scm.com/downloads)
 
-2. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002)
+2. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06)
 
 3. Open terminal locate the folder that will hold the project
 
@@ -35,7 +35,7 @@ git clone https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06.git
 The project can now run from the chosen folder
 
 ### Download project as zip
-1. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002)
+1. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06)
 
 2. Make sure you are on the front page
 
