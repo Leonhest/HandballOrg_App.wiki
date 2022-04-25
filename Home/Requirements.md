@@ -5,3 +5,4 @@ Temp
 - [Wireframes](Home/Requirements/Wireframes)
 - [Usability tests](Home/Requirements/Usability Tests)
 - [Universal design](Home/Requirements/Universal Design)
+- [Personas](Home/Requirements/Personas)
