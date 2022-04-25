@@ -27,7 +27,7 @@ legg inn tekst her
 
 ### Tournament test 
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.36.02](uploads/b9e82894c0bbe9e695a434d0ae3074cd/Skjermbilde_2022-04-24_kl._15.36.02.png)
+![Screenshot_2022-04-25_at_15.09.18](uploads/084f230045853614bf94f9f4218fa98a/Screenshot_2022-04-25_at_15.09.18.png)
 
 ### User test
 legg inn tekst her
