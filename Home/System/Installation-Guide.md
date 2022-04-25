@@ -13,7 +13,9 @@ Link to JDK17 download:
 [JDK 17 Download](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 
 ## Step 2 - Download the application
-### Download project through clone from git:
+The application can be downloaded with Git or by downloading the zip file
+
+### Opt 1 - Download project through clone from git:
 1. Download Git if you do not have Git: [Download Git](https://git-scm.com/downloads)
 
 2. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06)
@@ -29,7 +31,7 @@ git clone https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06.git
 
 The project can now run from the chosen folder
 
-### Download project as zip
+### Opt 2 - Download project as zip
 1. Go to the project in GitLab: [G1-06 GitLab](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06)
 
 2. Make sure you are on the front page
