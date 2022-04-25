@@ -1,4 +1,4 @@
-Testclasses for the application is located [**here**](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06/-/tree/master/finalprod/src/test/java/edu/ntnu/idatt1002/g106/handballapp/finalprod)
+Test classes for the application is located [**here**](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06/-/tree/master/finalprod/src/test/java/edu/ntnu/idatt1002/g106/handballapp/finalprod)
 
 # Backend
 ### Administrator test
