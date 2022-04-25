@@ -31,7 +31,7 @@ legg inn tekst her
 
 ### User test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.36.44](uploads/1ce7d6d7a005483901ce91025309c07a/Skjermbilde_2022-04-24_kl._15.36.44.png)
+![Screenshot_2022-04-25_at_15.10.41](uploads/c0d7e87e89439fc0a92c30a1d90fa354/Screenshot_2022-04-25_at_15.10.41.png)
 
 # Controller
 ### setUpMatchesController test
