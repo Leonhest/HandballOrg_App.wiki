@@ -36,4 +36,4 @@ legg inn tekst her
 # Controller
 ### setUpMatchesController test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.37.13](uploads/11700274a431243df72b9de75898df07/Skjermbilde_2022-04-24_kl._15.37.13.png)
+![Screenshot_2022-04-25_at_15.11.35](uploads/e440a82738294d47120feb0b807614f7/Screenshot_2022-04-25_at_15.11.35.png)
