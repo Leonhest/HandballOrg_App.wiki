@@ -1,21 +1,16 @@
 
 ## Step 1 - Required installation
-Be sure to have an IDE, Java17 and SDK 17
+Be sure to have an IDE, JDK 17
 
 It is crucial to download an **IDE** to run the application. 
 <br>
 An example for IDE is IntelliJ:
 [IntelliJ Download](https://www.jetbrains.com/help/idea/installation-guide.html)
 
-The application use **Java17** to run the code, if you have JAVA16 or lower, it is needed to download JAVA17.
+The application is developed with **JDK 17**. If you have JDK16 or lower, it is needed to download JDK17
 <br>
-Link to JAVA17 download:
-[Oracle JAVA17 download](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-
-The application is developed with **SDK 17**, because it gives benefits when developing a program. If you have SDK16 or lower, it is needed to download SDK17
-<br>
-Link to SDK17 download:
-[SDK 17 Download](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+Link to JDK17 download:
+[JDK 17 Download](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 
 ## Step 2 - Download the application
 ### Download project through clone from git:
