@@ -23,7 +23,7 @@ legg inn tekst her
 
 ### TournamentRegister test
 legg inn tekst her
-![Skjermbilde_2022-04-24_kl._15.34.05](uploads/24fe9b0cef79337856ef8baeb7e2accf/Skjermbilde_2022-04-24_kl._15.34.05.png)
+![Screenshot_2022-04-25_at_15.07.43](uploads/3bfbd1d875e4caef7fc9d7962c475081/Screenshot_2022-04-25_at_15.07.43.png)
 
 ### Tournament test 
 legg inn tekst her
