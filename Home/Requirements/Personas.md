@@ -1,4 +1,3 @@
-**Personas**
 ### Einar Tønning (54), works as consolent and as trainer<br>
 <img src = "https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06/-/wikis/uploads/b0c021e251fc01a2accca329572a7852/robert-godwin-cdksyTqEXzo-unsplash.jpg" width=300 hight=300> <br>
 Photo by [Robert Godvin](https://unsplash.com/@funpictures?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/s/photos/user-personas?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
