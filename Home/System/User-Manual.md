@@ -14,12 +14,15 @@
 </div>
 
 If A or E is selected, you must first select a tournament by either double-pressing or focusing (by pressing once) on it. In this case, it will be either tournament 1 or 2, but this may vary depending on which tournaments are added to the program. An example of this is shown below. In the example here, Asker is selected, and you can then press go to tournament or double-click on the selected tournament.
+
 <div align="center">
- <img src = "uploads/13511624f372608b314889fc3b353409/bilde3.png" width = 900 height = 500>
+ <img src = "uploads/3fcb7d5927ec2fe66d67f79acf6e376b/bildeheuehue.png" width = 600>
 </div>
-3. When selecting new tournament, this page is displayed. Here you can create a new tournament by filling in the marked squares. It is important to choose a date that has not been yet. Layout selects the number of teams to play. Press confirm to enter the tournament in the program.
+
+3. When selecting new tournament, this page is displayed. Here you can create a new tournament by 
+  filling in the marked squares. It is important to choose a date that has not been yet. Layout selects the number of teams to play. Press confirm to enter the tournament in the program.
 <div align="center">
- <img src = "uploads/8c7f4649d51fe7eaa42dd3fea89a7f9c/bilde4.png" width = 600>
+ <img src = "uploads/75450184194171dfc8059c4b9824bd90/picture99.png" width = 600>
 </div>
 
 4. If you choose instead A, (go to tournament) from point 2, this window will appear, it is then important that there is a tournament. It is this window that also appears after you have pressed confirm from the point above (point 3). Here you see an overview of the existing matches, at what time the matches will take place and which court the teams will play on. Here it is also possible to select the first and second judges on the right of the page. Furthermore, you can choose between different buttons: result, team, matches and helppage.
