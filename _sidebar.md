@@ -9,7 +9,7 @@
       - [User Tests](Home/Requirements/Tests/User Tests)
         - [Wireframe user test](Home/Requirements/Tests/User Tests/Wireframe user test)
       - [Usability tests](Home/Requirements/Tests/Usability Tests)
-        - [MVP user test](Home/Requirements/Tests/Usability tests/MVP user test)
+        - [MVP usability test](Home/Requirements/Tests/Usability tests/MVP usability test)
     - [Wireframes](Home/Requirements/Wireframes)
     - [Universal design](Home/Requirements/Universal Design)
       - [WCAG 2.1](Home/Requirements/Universal Design/WCAG 2.1)
