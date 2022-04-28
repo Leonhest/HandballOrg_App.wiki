@@ -8,21 +8,21 @@ Underneath are the use cases for the most important user interactions with the s
 ![selectRegion](uploads/5db826d2ba733064f80ada6ea7310d1b/selectRegion.png)
 <br>
 ### Set Up New Tournament
-![Set Up New Tournament](uploads/0bd92ad466e6d0a8af785afafea73e19/setUpNewTournament.png)
+![setUpNewTournament](uploads/d437dfb9ffb424eb9dd9d39e37da98c9/setUpNewTournament.png)
 <br>
 ### Add Team 
-![Add Team](uploads/c6ce3bddfd5ea29477e2160fe87e50a8/addTeam.png)
+![addTeam](uploads/7b52d3072db21933c6cd11b286407b9d/addTeam.png)
 <br>
 ### Auto-generate Matches
-![Auto-generate Matches](uploads/502ac733ed01d9df509ed63c9d651620/auto-generateMatches.png)
+![auto-generateMatches](uploads/a784275c7750e2e0c2ca718e34cdff0d/auto-generateMatches.png)
 <br>
 ### Add Referee(s)
-![Add Referee_s_](uploads/6b314a5653661bffd8ae4462d0485d02/addReferee_s_.png)
+![addReferee_s_](uploads/b32457f6ca3fef8f0c24fcbb20de9f47/addReferee_s_.png)
 <br>
 ### Register Result
-![Register Result](uploads/4d8b45e36166b3d029dbcfcd7679a502/registerResult.png)
+![registerResult](uploads/68d789f810afea86b2c52165037fb6cd/registerResult.png)
 <br>
 ### Log out
-![Log out](uploads/0eeed40f51d723819ba6f0b7af512d43/logout.png)
+![logout](uploads/67014b45d45717108d7af4b841471266/logout.png)
 
 - [Use-Case 1](Home/Requirements/Use Case Diagrams/Use case 1)
