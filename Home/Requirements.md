@@ -1,4 +1,3 @@
-Temp
 - [Domain model](Home/Requirements/Domain Model)
 - [Sequence diagrams](Home/Requirements/Sequence Diagrams)
 - [Use-Case diagrams](Home/Requirements/Use Case Diagrams)
