@@ -2,8 +2,8 @@ Attached is the sprint plan and retrospective for the sprint week 13-17
 
 Sprint week 13-17 plan:
 <br>
-[User_Test_plan_wireframe.pdf](uploads/62b435b08e0021700cd5536cf6311bdb/User_Test_plan_wireframe.pdf)
+[Sprint_plan_week_13-17.pdf](uploads/3e3bea57dca25ccf52cac2ff435ac334/Sprint_plan_week_13-17.pdf)
 
 Sprint week 13-17 retrospective:
 <br>
-[Wireframe_user_test_transcript.pdf](uploads/658b6f090c5dbcb12796487f76d9b75a/Wireframe_user_test.pdf)
+[Retrospective_meeting_13-17.docx.pdf](uploads/58f73c73ddd720dedd657a5cc88ec592/Retrospective_meeting_13-17.docx.pdf)
