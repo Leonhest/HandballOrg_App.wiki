@@ -43,6 +43,17 @@ The project can now run from the chosen folder
 ![ZipDownload](uploads/452f572467b663e63cdaf46cb826c14a/ZipDownload.jpg)
 # Run Application:
 # Option 1:
+## Step 3 - Open the project folder
+1. Select either HandballApplicationMac or HanballApplicationWin depending on your operating system.
+![step3](uploads/7dbd3a58e5367d5044d15678cd986ecf/step3.png)
+
+## Step 4 - Run Jar file
+1. Run the application by double clicking the Jar file.
+![Step4](uploads/5eca3f455dab257a11a4a527bd148970/Step4.png)
+
+## Step 5 - Select saved data
+1. Navigate to the same folder and choose the savedTournament file to import saved data.
+![Step5](uploads/351ef04679b809ad59c8006a4e725a1a/Step5.png)
 
 # Option 2:
 ## Step 3 - Open the project in an IDE
@@ -74,6 +85,12 @@ To run the application, a configuration is needed
 The window will change to the first page presented when intelliJ opens a project. At the "Add configuration" this should be shown:
 ![Skjermbilde_2022-04-23_kl._22.25.37](uploads/8749dfd58ee8382757003261da2a7a2b/Skjermbilde_2022-04-23_kl._22.25.37.png)
 
+## Step 4 - Select saved data
+1. Navigate to either HandballApplicationMac or HandballApplicationWin depending on your operating system.
+![step3](uploads/7dbd3a58e5367d5044d15678cd986ecf/step3.png)
+
+2. Choose the savedTournament file to import saved data.
+![Step5](uploads/351ef04679b809ad59c8006a4e725a1a/Step5.png)
 **Now the application is ready to run**
 
 
