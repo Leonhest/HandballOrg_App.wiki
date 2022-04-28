@@ -28,7 +28,9 @@ Underneath are the use cases for the most important user interactions with the s
 ### View Result
 ![viewResults](uploads/edae4cee941ddf3f0ddd66bc17a03535/viewResults.png)
 <br>
-
+### Get help
+![getHelp](uploads/fa9399db711d98582c6525a56f1f09e2/getHelp.png)
+<br>
 ### Log out
 ![logout](uploads/67014b45d45717108d7af4b841471266/logout.png)
 
