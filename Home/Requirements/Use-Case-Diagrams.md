@@ -7,6 +7,9 @@ Underneath are the use cases for the most important user interactions with the s
 ### Select Region
 ![selectRegion](uploads/5db826d2ba733064f80ada6ea7310d1b/selectRegion.png)
 <br>
+### Select Tournament
+![selectTournament](uploads/a67adfc7a942dd2036aa9f38370a9910/selectTournament.png)
+<br>
 ### Set Up New Tournament
 ![setUpNewTournament](uploads/d437dfb9ffb424eb9dd9d39e37da98c9/setUpNewTournament.png)
 <br>
