@@ -29,7 +29,7 @@ Underneath are the use cases for the most important user interactions with the s
 ![viewResults](uploads/edae4cee941ddf3f0ddd66bc17a03535/viewResults.png)
 <br>
 ### Get help
-![getHelp](uploads/fa9399db711d98582c6525a56f1f09e2/getHelp.png)
+![helpPage](uploads/8270e93e9ea363e0dc63d9e97f7e4b63/helpPage.png)
 <br>
 ### Log out
 ![logout](uploads/67014b45d45717108d7af4b841471266/logout.png)
