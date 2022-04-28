@@ -2,10 +2,10 @@
 Underneath are the use cases for the most important user interactions with the system. 
 
 ### Load Data
-![Load Data](uploads/dda41f1ee4e0a2bd739ee7cf9766d26d/loadData.png)
+![loadData](uploads/ff932edf5d86d25f849e9067c966d671/loadData.png)
 <br>
 ### Select Region
-![Select Region](uploads/9e7296724794b69d17d85651cb71ecc3/selectRegion.png)
+![selectRegion](uploads/5db826d2ba733064f80ada6ea7310d1b/selectRegion.png)
 <br>
 ### Set Up New Tournament
 ![Set Up New Tournament](uploads/0bd92ad466e6d0a8af785afafea73e19/setUpNewTournament.png)
