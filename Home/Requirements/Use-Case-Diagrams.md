@@ -38,4 +38,4 @@ Underneath are the use cases for the most important user interactions with the s
 ![viewMatches](uploads/44e6641ce845631ea589772160d7f670/viewMatches.png)
 
 ### Use case diagram
-![HandballAppConnectionTournament_fianlprod_Use_case](uploads/52ed616fcd257d2842407a79bc28305d/HandballAppConnectionTournament_fianlprod_Use_case.png)
+![HandballAppConnectionTournament_fianlprod_Use_case](uploads/79c82e3ad893bf54fb568638fa237e08/HandballAppConnectionTournament_fianlprod_Use_case.png)
