@@ -41,8 +41,8 @@ The project can now run from the chosen folder
 4. Press "zip"
 
 ![ZipDownload](uploads/452f572467b663e63cdaf46cb826c14a/ZipDownload.jpg)
-### Option 1:
-### Option 2:
+# Option 1:
+# Option 2:
 ## Step 3 - Open the project in an IDE
 The project runs through an IDE. This example is opened in IntelliJ 
 1. Open IntelliJ and press "Open": arrow 1 on the illustration beneath
