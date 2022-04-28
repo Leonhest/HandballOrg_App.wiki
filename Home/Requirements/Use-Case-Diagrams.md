@@ -1,9 +1,6 @@
 ### Text representation of use cases
 Underneath are the use cases for the most important user interactions with the system. 
 
-### Load Data
-![loadData](uploads/ff932edf5d86d25f849e9067c966d671/loadData.png)
-<br>
 ### Select Region
 ![selectRegion](uploads/5db826d2ba733064f80ada6ea7310d1b/selectRegion.png)
 <br>
@@ -33,5 +30,12 @@ Underneath are the use cases for the most important user interactions with the s
 <br>
 ### Log out
 ![logout](uploads/67014b45d45717108d7af4b841471266/logout.png)
+<br>
+### Provide help
+![provideHelp](uploads/d66c5e486e8866756ac7229c45a80fc8/provideHelp.png)
+<br>
+### View match
+![viewMatches](uploads/44e6641ce845631ea589772160d7f670/viewMatches.png)
 
-- [Use-Case 1](Home/Requirements/Use Case Diagrams/Use case 1)
+### Use case diagram
+![HandballAppConnectionTournament_fianlprod_Use_case](uploads/751badf5414329ce43a51eaa796443b3/HandballAppConnectionTournament_fianlprod_Use_case.png)
