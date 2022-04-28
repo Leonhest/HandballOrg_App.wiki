@@ -85,7 +85,7 @@ To run the application, a configuration is needed
 The window will change to the first page presented when intelliJ opens a project. At the "Add configuration" this should be shown:
 ![Skjermbilde_2022-04-23_kl._22.25.37](uploads/8749dfd58ee8382757003261da2a7a2b/Skjermbilde_2022-04-23_kl._22.25.37.png)
 
-## Step 4 - Select saved data
+## Step 5 - Select saved data
 1. Navigate to either HandballApplicationMac or HandballApplicationWin depending on your operating system.
 ![step3](uploads/7dbd3a58e5367d5044d15678cd986ecf/step3.png)
 
