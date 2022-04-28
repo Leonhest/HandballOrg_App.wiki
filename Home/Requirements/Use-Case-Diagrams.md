@@ -4,7 +4,7 @@ Underneath are the use cases for the most important user interactions with the s
 ### Load Data
 ![Load Data](uploads/dda41f1ee4e0a2bd739ee7cf9766d26d/loadData.png)
 <br>
-### Select Region]
+### Select Region
 ![Select Region](uploads/9e7296724794b69d17d85651cb71ecc3/selectRegion.png)
 <br>
 ### Set Up New Tournament
