@@ -40,5 +40,8 @@ Underneath are the use cases for the most important user interactions with the s
 ### Remove tournament
 ![removeTournament](uploads/59b2215821f14eebceb81f86283978c6/removeTournament.png)
 
+### View team
+![viewTeam](uploads/b2d3fec34b9f8119a735353c66516f84/viewTeam.png)
+
 ### Use case diagram
 ![HandballAppConnectionTournament_fianlprod_Use_case](uploads/79c82e3ad893bf54fb568638fa237e08/HandballAppConnectionTournament_fianlprod_Use_case.png)
