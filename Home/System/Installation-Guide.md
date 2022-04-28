@@ -41,7 +41,7 @@ The project can now run from the chosen folder
 4. Press "zip"
 
 ![ZipDownload](uploads/452f572467b663e63cdaf46cb826c14a/ZipDownload.jpg)
-#Run Application:
+# Run Application:
 # Option 1:
 
 # Option 2:
