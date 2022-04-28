@@ -4,7 +4,6 @@
     - [Domain model](Home/Requirements/Domain model)
     - [Sequence diagrams](Home/Requirements/Sequence Diagrams)
     - [Use-Case diagrams](Home/Requirements/Use Case Diagrams)
-      - [Use-Case 1](Home/Requirements/Use Case Diagrams/Use Case 1)
     - [Tests](Home/Requirements/Tests)
       - [User Tests](Home/Requirements/Tests/User Tests)
         - [Wireframe user test](Home/Requirements/Tests/User Tests/Wireframe user test)
