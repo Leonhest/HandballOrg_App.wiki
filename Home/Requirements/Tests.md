@@ -1,5 +1,5 @@
 Here you can see the tests we ran with Linda, our customer:
 
->[Wireframe user test](Home/Requirements/Tests/User Tests/Wireframe user test)
+-[Wireframe user test](https://github.com/Leonhest/HandballOrg_App/wiki/User-Tests)
 
->[MVP user test](Home/Requirements/Tests/Usability tests/MVP user test)
+-[MVP user test](https://github.com/Leonhest/HandballOrg_App/wiki/Usability-Tests)
