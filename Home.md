@@ -10,9 +10,9 @@
 - Tomas Beranek
 
 ### Table of content
-- [Vision document](Home/Vision_document)
-- [Requirement specification](Home/Requirements)
-- [System documentation](Home/System)
+- [Vision document](https://github.com/Leonhest/HandballOrg_App/wiki/Vision-document)
+- [Requirement specification](https://github.com/Leonhest/HandballOrg_App/wiki/Requirements)
+- [System documentation](https://github.com/Leonhest/HandballOrg_App/wiki/System)
 - [Gitlab Pages](https://g1-06.pages.stud.idi.ntnu.no/idatt-1002-2022-1-06)
 
 ### Wiki Structure
