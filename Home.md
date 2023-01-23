@@ -20,4 +20,3 @@
 <div align="center">
  <img src = "https://raw.githubusercontent.com/wiki/Leonhest/HandballOrg_App/uploads/a0f3ed6bfaee742e6458ff7786b13572/wiki_struct_pic.png" width = 600>
 </div>
-![wiki_struct_pic](https://raw.githubusercontent.com/wiki/Leonhest/HandballOrg_App/uploads/a0f3ed6bfaee742e6458ff7786b13572/wiki_struct_pic.png)
