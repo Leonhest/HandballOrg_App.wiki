@@ -1,7 +1,7 @@
 [Home](Home)
   - [Vision document](Home/Vision document)
   - [Requirements](Home/Requirements)
-    - [Domain model](Domain model)
+    - [Domain model](Home/Requirements/Domain_model)
     - [Sequence diagrams](Home/Requirements/Sequence Diagrams)
     - [Use-Case diagrams](Home/Requirements/Use Case Diagrams)
     - [Tests](Home/Requirements/Tests)
