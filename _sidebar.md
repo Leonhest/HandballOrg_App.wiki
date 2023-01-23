@@ -24,6 +24,6 @@
     - [User manual](Home/System/User_Manual)
     - [Installation Guide](Home/System/Installation_Guide)
     - [Persistence](Home/System/Persistence)
-    - [Class diagrams](Home/System/Class_Diagrams)
+    - [Class diagrams](https://github.com/Leonhest/HandballOrg_App/wiki/Class-Diagrams)
     - [Project structure](Home/System/Project_Structure)
  
