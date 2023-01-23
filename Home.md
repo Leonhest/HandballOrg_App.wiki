@@ -10,7 +10,7 @@
 - Tomas Beranek
 
 ### Table of content
-- [Vision document](Home/Vision document)
+- [Vision document](Home/Vision_document)
 - [Requirement specification](Home/Requirements)
 - [System documentation](Home/System)
 - [Gitlab Pages](https://g1-06.pages.stud.idi.ntnu.no/idatt-1002-2022-1-06)
